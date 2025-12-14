@@ -1,0 +1,129 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+    background: linear-gradient(to bottom, #000428, #004e92);
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden;
+}
+
+
+.main-container {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    max-width: 500px;
+    width: 90%;
+    z-index: 10;
+    position: relative;
+}
+
+h1 {
+    font-family: 'Lobster', cursive;
+    color: #fff;
+    font-size: 3.5rem;
+    margin: 0;
+    text-shadow: 0 0 10px rgba(255,255,255,0.5);
+}
+
+.subtitle-msg {
+    color: #e0e0e0;
+    font-size: 1.1rem;
+    margin-top: 5px;
+    margin-bottom: 20px;
+    font-weight: 300;
+}
+
+
+.tree-img {
+    width: 140px;
+    height: auto;
+    display: block;
+    margin: 0 auto 15px auto;
+    filter: drop-shadow(0 5px 15px rgba(0,0,0,0.3));
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+}
+
+
+.countdown-container {
+    margin: 20px 0;
+    padding: 15px;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+.count-label {
+    font-size: 0.8rem;
+    color: #ffce00;
+    font-weight: bold;
+    margin: 0 0 5px 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+#countdown {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #fff;
+    font-variant-numeric: tabular-nums;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+}
+
+
+.message-box {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 15px;
+    border-radius: 15px;
+    color: #004e92;
+    margin-top: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.message-box h3 {
+    margin: 0 0 5px 0;
+    color: #d32f2f;
+    font-size: 1.2rem;
+}
+
+.msg-text {
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+.footer-text {
+    font-size: 0.7rem;
+    color: rgba(255, 255, 255, 0.6);
+    margin-top: 20px;
+}
+
+
+.snowflake {
+    position: fixed;
+    top: -20px;
+    color: #fff;
+    user-select: none;
+    pointer-events: none;
+    z-index: 100;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    to { transform: translateY(110vh); }
+}
